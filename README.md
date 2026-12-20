@@ -1,0 +1,1 @@
+This is to explain Merge Conflicts and brnach polcies
